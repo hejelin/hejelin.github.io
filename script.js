@@ -48,6 +48,31 @@ Did you wanna look at my code? Well, feel free! You might find some fun stuff �
 	innerHeight = window.innerHeight;
 	offsetTop = window.scrollY;
 
+	var copyEmailButton = document.getElementById("copy_email");
+	var copyEmailLabel = document.getElementById("copy_email_label");
+	var copyEmailStatus = document.getElementById("copy_email_status");
+	var defaultCopyEmailLabel = copyEmailLabel.textContent;
+	var copyEmailFeedbackTimeout;
+	copyEmailButton.addEventListener("click", async function() {
+		window.clearTimeout(copyEmailFeedbackTimeout);
+		try {
+			if (!navigator.clipboard || !navigator.clipboard.writeText) {
+				throw new Error("Clipboard API is unavailable in this browser context.");
+			}
+			await navigator.clipboard.writeText(copyEmailButton.dataset.email);
+			copyEmailLabel.textContent = "Copied!";
+			copyEmailStatus.textContent = "Email address copied to clipboard.";
+		} catch (error) {
+			console.error("Could not copy the email address to the clipboard.", error);
+			copyEmailLabel.textContent = "Copy failed";
+			copyEmailStatus.textContent = "Could not copy email address. Clipboard access may be unavailable.";
+		}
+		copyEmailFeedbackTimeout = window.setTimeout(function() {
+			copyEmailLabel.textContent = defaultCopyEmailLabel;
+			copyEmailStatus.textContent = "";
+		}, 1800);
+	});
+
 	var bye = document.getElementById("bye");
 	if (bye && byes) {
 		bye.innerHTML = byes[Math.min(11, Math.round(Math.random() * byes.length))] + "! 🦄";
@@ -126,8 +151,8 @@ function showSomeProjects(some) {
 	var remainingCount = projects.length - seenProjects.size;
 
 	shuffleButton.innerHTML = remainingCount
-		? 'Show me something else <span aria-hidden="true">↻</span>'
-		: 'Show me again <span aria-hidden="true">↻</span>';
+		? 'Show others <span aria-hidden="true">↻</span>'
+		: 'Start over <span aria-hidden="true">↻</span>';
 }
 
 function randomizeProjects(items) {
@@ -185,7 +210,7 @@ function getProjectEl(title, desc, img_url, tags, project_date, url) {
 	description.appendChild(proj_desc);
 
 	if (url != null) {
-		description.innerHTML += "<a href=\"" + url + "\" target=\"_blank\" class=\"button_link\">LINK</a>";
+		description.innerHTML += "<a href=\"" + url + "\" target=\"_blank\" class=\"button button_secondary\">LINK</a>";
 	}
 
 	cont.appendChild(proj_img);

@@ -113,14 +113,6 @@ function showSomeProjects(some) {
 
 		projectsContainer.appendChild(node);
 	}
-
-	/**
-	var btn = document.createElement("BUTTON");
-	btn.innerHTML = "SHOW ALL";
-	btn.id = "project_btn";
-	btn.classList.add("action_btn");
-	btn.addEventListener('click', showAllProjects);
-	projectsContainer.appendChild(btn); */
 }
 
 function showAllProjects() {

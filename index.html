@@ -22,7 +22,8 @@
 			<a href="#toolbox">Toolbox</a>
 			<a href="#writing">Writing and speaking</a>
 		</nav>
-		<a class="header_contact" href="mailto:elin@hejelin.com">Say hello <span aria-hidden="true">↗</span></a>
+		<button class="button button_secondary header_contact" id="copy_email" type="button" aria-label="Copy email address" data-email="elin@hejelin.com"><span id="copy_email_label">elin@hejelin.com</span> <span aria-hidden="true">⧉</span></button>
+		<span class="visually_hidden" id="copy_email_status" role="status" aria-live="polite"></span>
 	</header>
 
 	<main id="main">
@@ -31,7 +32,7 @@
 				<p class="eyebrow">Tech researcher &amp; engineer · Östersund, Sweden</p>
 				<h1 id="hero_title">👋 Hej, I'm Elin</h1>
 				<p class="hero_intro">I'm an enthusiastic engineer drawn to the intersections of tech, design, product, organisational leadership, strategy and society. I've been an android developer, senior engineer, tech lead, tech industry researcher and incapable of staying away from improving things around me.</p>
-				<p class="disclaimer">⚠️ Work in progress!! ⚠️ Some texts are unfinished, there's tons of design inconsistencies (I'm fascinated by the number of distinct button designs copilot decided to throw in, I'll get to them soon 🥲) but I wanted this online rather than perfect because I'm going insane. Thanks for your oversight 🙏</p>
+				<p class="disclaimer">⚠️ Work in progress!! ⚠️ Some texts are unfinished and there are still design inconsistencies, but I wanted this online rather than perfect because I'm going insane. Thanks for your oversight 🙏</p>
 				<div class="hero_actions">
 					<a class="button button_primary" href="#services">Work with me!<span aria-hidden="true">↓</span></a>
 					<a class="button button_primary" href="#toolbox">What I can do<span aria-hidden="true">↓</span></a>
@@ -160,7 +161,7 @@
 				<p>Because I'm drawn to points of friction and want to understand and explain problems and challenges I see around me, I thrive in environments where it's possible and encouraged to have open conversations, where questions, curiosity and new perspectives are welcomed, and where it's possible or encouraged to leave your lane.  I've been told I do this with "natural ego-less honesty", probably because I think people generally want to do the best they can and we often want the same outcomes, but might have different ideas for how to get there.</p>
 				<p>I work remotely, or hybrid/onsite in Östersund. For remote work, I like travelling for in-person project start-up and check-ins throughout. <br /><br />I do well working in intensive spikes or short-ish projects with time for rest and reflection afterwards.</p>
 			</aside>
-			<a class="button button_light" href="mailto:elin@hejelin.com?subject=Let%27s%20work%20together">Oooh, that sounds interesting!<span aria-hidden="true">↗</span></a>
+			<a class="button button_secondary" href="mailto:elin@hejelin.com?subject=Let%27s%20work%20together">Oooh, that sounds interesting!<span aria-hidden="true">↗</span></a>
 		</section>
 
 		<section class="work_section section_shell" id="work" aria-labelledby="work_title">
@@ -170,7 +171,7 @@
 						<div class="section_kicker">Experience</div>
 						<h2 id="experience_title">A few things I've <em>done.</em></h2>
 					</div>
-					<a class="text_link" href="https://docs.google.com/document/d/1jwepskSj6LujnUvlfk-yD05KfvodA6URdmDBIOBurMg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Full résumé <span aria-hidden="true">↗</span></a>
+					<a class="button button_secondary" href="https://docs.google.com/document/d/1jwepskSj6LujnUvlfk-yD05KfvodA6URdmDBIOBurMg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Full résumé <span aria-hidden="true">↗</span></a>
 				</div>
 				<div class="experience_list">
 					<article class="experience_item">
@@ -227,19 +228,21 @@
 					</article>
 				</div>
 			</div>
+			<!--  I don't know what to do with the projects, so for now, they don't exist. I'll get back to them eventually. Maybe.
 			<div class="section_heading">
 				<div>
 					<div class="section_kicker">Random projects</div>
 					<h2 id="work_title">A few things I've <em>made.</em></h2>
 				</div>
 				<div class="project_controls">
-					<button class="shuffle_button" id="shuffle_projects" type="button" disabled>Shuffle projects <span aria-hidden="true">↻</span></button>
+					<p>Here is a random selection of hacks and side projects I've worked on throughout the years, in no particular order.</p>
+					<button class="button button_secondary" id="shuffle_projects" type="button" disabled>Show me others <span aria-hidden="true">↻</span></button>
 				</div>
 			</div>
 			<div id="projects" class="projects_grid" aria-live="polite">
 				<div class="proj_fullscreen" role="presentation"></div>
 				<div class="placeholder_proj" aria-hidden="true"></div>
-			</div>
+			</div> -->
 		</section>
 
 		<section class="toolbox_section section_shell" id="toolbox" aria-labelledby="toolbox_title">
@@ -327,7 +330,7 @@
 					<div class="section_kicker">Writing and speaking</div>
 					<h2 id="writing_title">A few things I've <em>shared.</em></h2>
 				</div>
-				<a class="text_link" href="https://hejelin.substack.com" target="_blank" rel="noopener noreferrer">More on Substack <span aria-hidden="true">↗</span></a>
+				<a class="button button_secondary" href="https://hejelin.substack.com" target="_blank" rel="noopener noreferrer">More on Substack <span aria-hidden="true">↗</span></a>
 			</div>
 			<div class="examples_grid">
 				<a class="example_card" href="https://www.youtube.com/watch?v=D7Cr50Mom4M" target="_blank" rel="noopener noreferrer">
@@ -395,7 +398,7 @@
 			<div>
 				<h2>Let's do something <em>interesting!</em></h2>
 			</div>
-			<a class="button button_light" href="mailto:elin@hejelin.com">elin@hejelin.com <span aria-hidden="true">↗</span></a>
+			<a class="button button_secondary" href="mailto:elin@hejelin.com">elin@hejelin.com <span aria-hidden="true">↗</span></a>
 		</div>
 		<div class="footer_bottom">
 			<a class="wordmark footer_wordmark" href="#top">HE</a>

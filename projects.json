@@ -41,11 +41,11 @@
 	},
 	{
 		"title": "Designing Mobile Permission Prompts",
-		"desc": "I wrote a paper for a student conference, researching mobile permission prompts. The paper analyses the current use of permission prompts, and suggests to reformulate the permission prompts to better inform users about why permissions are needed.",
+		"desc": "I wrote a paper for a student conference, researching mobile permission prompts. The paper analyses the current use of permission prompts, and suggests to reformulate the permission prompts to better inform users about why permissions are needed. Pages 47-59.",
 		"img_url": "imgs/dmpp.png",
 		"tags": "conference article android uni",
 		"project_date": "May 2015",
-		"url": null
+		"url": "https://umu.diva-portal.org/smash/get/diva2:910738/FULLTEXT01.pdf"
 	},
 	{
 		"title": "Artnet",
@@ -61,29 +61,6 @@
 		"img_url": "imgs/dateme.png",
 		"tags": "android web mean-stack uni",
 		"project_date": "Nov 2014",
-		"url": null
-	},
-	{
-		"title": "Hashtagz",
-		"desc": "Hashtagz was a mashup app that used the APIs for Instagram, 500px and Flickr to display images based on a search query for hashtags.",
-		"img_url": "imgs/hashtagz.png",
-		"tags": "mean-stack mashup web uni",
-		"project_date": "June 2014",
-		"url": null
-	},
-	{
-		"title": "Glass Emulator",
-		"desc": "A simple and web based emulator for Google Glass that allowed the user to prototype cards on Glass.",
-		"img_url": "imgs/glassemul.png",
-		"tags": "web angular uni",
-		"project_date": "April 2014"
-	},
-	{
-		"title": "Learn with (Google) Glass",
-		"desc": "An AR homework service that used a web interface where teachers could create lessons and challenges with image, audio, video and text. These lessons were then sent to Google Glass, which the students used to solve the challenges.",
-		"img_url": "imgs/gg.png",
-		"tags": "google-glass web uni",
-		"project_date": "May 2014",
 		"url": null
 	},
 	{
@@ -116,7 +93,6 @@
 		"img_url": "imgs/bouncy-logo.gif",
 		"tags": "code",
 		"project_date": "2016",
-		"url": null
-
+		"url": "/old-index.html"
 	}
 ]}
